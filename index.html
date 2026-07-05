@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Selamat Pulang Sayang</title>
+    <meta name="description" content="Sebuah halaman kecil untuk menyambut kamu pulang dengan hangat." />
+    <meta property="og:title" content="Selamat Pulang Sayang" />
+    <meta property="og:description" content="Ada yang nunggu kamu pulang dengan sayang." />
+    <meta property="og:type" content="website" />
+    <script>
+      document.documentElement.className = document.documentElement.className.replace("no-js", "js");
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="aurora aurora-one"></div>
+      <div class="aurora aurora-two"></div>
+      <div class="light-trail"></div>
+      <div id="sky" class="sky"></div>
+    </div>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">for the girl coming home tonight</p>
+        <h1 id="hero-title">Selamat Pulang, <span data-config="nickname">Uen</span></h1>
+        <p class="hero-copy">
+          Semoga <span data-config="fromCity">Bandung</span> hari ini bikin kamu banyak ketawa, banyak cerita, dan pulang
+          dengan hati yang ringan. Aku cuma mau bilang: hati-hati di jalan ya, aku tunggu kamu pulang.
+        </p>
+
+        <div id="countdown" class="countdown" hidden>
+          <span>Perkiraan sampai</span>
+          <div class="countdown-grid" aria-live="polite">
+            <strong data-time="days">0</strong><small>Hari</small>
+            <strong data-time="hours">0</strong><small>Jam</small>
+            <strong data-time="minutes">0</strong><small>Menit</small>
+            <strong data-time="seconds">0</strong><small>Detik</small>
+          </div>
+          <p id="countdown-message"></p>
+        </div>
+      </section>
+
+      <section class="route-card glass" data-reveal aria-label="Rute pulang">
+        <div class="route-point">
+          <small>Dari</small>
+          <strong data-config="fromCity">Bandung</strong>
+        </div>
+        <div class="route-heart" aria-hidden="true">&hearts;</div>
+        <div class="route-point">
+          <small>Menuju</small>
+          <strong data-config="toPlace">Pulang</strong>
+        </div>
+        <p>Bukan cuma pulang ke kota, tapi pulang ke orang yang selalu senang dengar cerita kamu.</p>
+      </section>
+
+      <section class="message-card glass" data-reveal aria-labelledby="message-title">
+        <h2 id="message-title">Untuk <span data-config="girlfriendName">Maurren</span></h2>
+        <div class="letter-text">
+          <p>Sayang,</p>
+          <p>Aku senang kamu bisa punya waktu buat main, ketawa, dan menikmati hari sama teman-teman kamu di <span data-config="fromCity">Bandung</span>.</p>
+          <p>Aku tahu kadang kamu juga butuh ruang buat senang-senang, ngobrol, dan jadi diri kamu sendiri. Dan aku suka melihat kamu bisa punya hari yang baik seperti itu.</p>
+          <p>Nanti kalau kamu sudah di jalan pulang, jangan buru-buru. Pulang pelan-pelan, kabarin kalau sempat, dan istirahat kalau capek.</p>
+          <p>Aku di sini bukan buat bikin kamu merasa harus cepat pulang. Aku cuma mau jadi salah satu hal kecil yang bikin kamu merasa: "ternyata ada yang nunggu aku dengan sayang."</p>
+          <p>Selamat pulang, sayang.<br />Aku tunggu cerita kamu.</p>
+        </div>
+      </section>
+
+      <section class="memory-section" data-reveal aria-labelledby="memory-title">
+        <h2 id="memory-title">Harapan kecil buat malam ini</h2>
+        <div class="memory-grid">
+          <article class="memory-card photo-one">
+            <h3>Yang aku tunggu</h3>
+            <p>Bukan cuma kamu pulang, tapi momen kamu cerita sambil ketawa kecil tentang hari ini.</p>
+          </article>
+          <article class="memory-card photo-two">
+            <h3>Yang aku harap</h3>
+            <p>Semoga perjalanan kamu aman, badan kamu nggak terlalu capek, dan hati kamu tetap hangat.</p>
+          </article>
+          <article class="memory-card photo-three">
+            <h3>Yang aku simpan</h3>
+            <p>Rasa sayang yang nggak harus ramai, tapi selalu ada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="waiting-section glass" data-reveal aria-labelledby="waiting-title">
+        <h2 id="waiting-title">Hal-hal kecil yang nunggu kamu</h2>
+        <ul class="waiting-list">
+          <li>cerita random kamu</li>
+          <li>suara kamu bilang "aku udah pulang"</li>
+          <li>kabar kalau kamu sudah sampai</li>
+          <li>senyum kamu setelah hari yang panjang</li>
+          <li>aku, yang masih sayang kamu seperti biasa</li>
+        </ul>
+      </section>
+
+      <section class="small-letter glass" data-reveal aria-labelledby="small-letter-title">
+        <h2 id="small-letter-title">Surat kecil</h2>
+        <button id="letter-toggle" class="ghost-button" type="button" aria-expanded="false" aria-controls="letter-panel">
+          Buka surat kecil
+        </button>
+        <div id="letter-panel" class="letter-panel">
+          <div>
+            <p>Aku nggak tahu hari ini kamu pulang jam berapa,<br />atau seberapa capek kamu setelah jalan-jalan.</p>
+            <p>Tapi aku tahu satu hal:<br />setiap kamu pulang, selalu ada bagian dari aku yang ikut tenang.</p>
+            <p>Terima kasih karena tetap jadi kamu. Terima kasih karena masih jadi rumah yang aku pilih. Dan semoga setelah hari yang panjang di <span data-config="fromCity">Bandung</span>, kamu pulang dengan perasaan yang baik-baik saja.</p>
+            <p>Aku sayang kamu.</p>
+            <small>Kalau sudah sampai, kabarin aku ya.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" data-reveal>
+        <a id="whatsapp-link" class="primary-button" href="https://wa.me/6287884242020" target="_blank" rel="noreferrer">
+          Aku sudah pulang &hearts;
+        </a>
+        <p>Klik kalau kamu sudah sampai dan mau kasih kabar.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Dibuat bukan untuk meminta kamu cepat pulang,<br />tapi untuk menyambut kamu saat kamu akhirnya pulang.</p>
+      <small>from someone who is happy to be your home.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
